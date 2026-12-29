@@ -1,4 +1,4 @@
-# Hi, I'm Rona Nasr Esfahani
+# Hi, I'm Rona Nasr 
 
 M.Sc. Physics student at the University of Cologne, focusing on quantum error correction and quantum information.
 
